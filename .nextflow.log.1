@@ -1,0 +1,83 @@
+May-06 20:51:59.424 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main_test.nf
+May-06 20:51:59.468 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.0
+May-06 20:51:59.483 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/Users/sly/.nextflow/plugins; core-plugins: nf-amazon@3.9.0,nf-azure@1.22.2,nf-cloudcache@0.6.0,nf-codecommit@0.5.1,nf-console@1.3.0,nf-google@1.27.2,nf-k8s@1.5.2,nf-seqera@0.19.0,nf-tower@1.27.0,nf-wave@1.20.0
+May-06 20:51:59.505 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+May-06 20:51:59.505 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+May-06 20:51:59.507 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+May-06 20:51:59.517 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+May-06 20:51:59.636 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+May-06 20:51:59.639 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+May-06 20:51:59.651 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+May-06 20:51:59.667 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+May-06 20:51:59.668 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+May-06 20:51:59.682 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /Users/sly/.nextflow/secrets/store.json
+May-06 20:51:59.687 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@2b98b3bb] - activable => nextflow.secret.LocalSecretsProvider@2b98b3bb
+May-06 20:51:59.708 [main] DEBUG nextflow.cli.CmdRun - Launching `main_test.nf` [zen_mcclintock] - revision: 26aea3e95e
+May-06 20:51:59.778 [main] DEBUG nextflow.Session - Session UUID: 4ecb1df9-1471-4e02-925a-23b51077ca1d
+May-06 20:51:59.778 [main] DEBUG nextflow.Session - Run name: zen_mcclintock
+May-06 20:51:59.778 [main] DEBUG nextflow.Session - Executor pool size: 8
+May-06 20:51:59.785 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+May-06 20:51:59.787 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+May-06 20:51:59.817 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.0 build 12031
+  Created: 29-04-2026 04:00 UTC (00:00 EDT)
+  System: Mac OS X 26.4.1
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+  Encoding: UTF-8 (UTF-8)
+  Process: 24614@Mac.lan [192.168.1.21]
+  CPUs: 8 - Mem: 8 GB (86.1 MB) - Swap: 6 GB (873.4 MB)
+May-06 20:51:59.823 [main] DEBUG nextflow.Session - Work-dir: /Users/sly/Downloads/perturbseq_pipeline/work [Mac OS X]
+May-06 20:51:59.823 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /Users/sly/Downloads/perturbseq_pipeline/bin
+May-06 20:51:59.829 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+May-06 20:51:59.834 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+May-06 20:51:59.834 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+May-06 20:51:59.856 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+May-06 20:51:59.863 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+May-06 20:51:59.907 [main] DEBUG nextflow.Session - Session start
+May-06 20:51:59.912 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+May-06 20:52:00.190 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+May-06 20:52:00.250 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+May-06 20:52:00.250 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+May-06 20:52:00.254 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+May-06 20:52:00.258 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=8 GB; capacity=8; pollInterval=100ms; dumpInterval=5m
+May-06 20:52:00.260 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+May-06 20:52:00.279 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'ASSIGN_GRNAS': maxForks=0; fair=false; array=0
+May-06 20:52:00.298 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+May-06 20:52:00.298 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+May-06 20:52:00.298 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'CALCULATE_KNOCKDOWN': maxForks=0; fair=false; array=0
+May-06 20:52:00.315 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+May-06 20:52:00.316 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+May-06 20:52:00.316 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GENERATE_REPORT': maxForks=0; fair=false; array=0
+May-06 20:52:00.317 [main] DEBUG nextflow.Session - Process names: CALCULATE_KNOCKDOWN, GENERATE_REPORT, ASSIGN_GRNAS
+May-06 20:52:00.318 [main] DEBUG nextflow.Session - Igniting dataflow network (4)
+May-06 20:52:00.318 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > ASSIGN_GRNAS
+May-06 20:52:00.318 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > CALCULATE_KNOCKDOWN
+May-06 20:52:00.318 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GENERATE_REPORT
+May-06 20:52:00.319 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Main: /Users/sly/Downloads/perturbseq_pipeline/main_test.nf
+May-06 20:52:00.319 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+May-06 20:52:00.319 [main] DEBUG nextflow.Session - Session await
+May-06 20:52:00.390 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+May-06 20:52:00.391 [Task submitter] INFO  nextflow.Session - [ff/fe93fd] Submitted process > ASSIGN_GRNAS (Processing sample1)
+May-06 20:52:00.395 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+May-06 20:52:00.395 [Task submitter] INFO  nextflow.Session - [0c/3ea911] Submitted process > ASSIGN_GRNAS (Processing sample2)
+May-06 20:52:00.424 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: ASSIGN_GRNAS (Processing sample1); status: COMPLETED; exit: 0; error: -; workDir: /Users/sly/Downloads/perturbseq_pipeline/work/ff/fe93fd6039be5cc97819cfa7349837]
+May-06 20:52:00.424 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+May-06 20:52:00.425 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: ASSIGN_GRNAS (Processing sample2); status: COMPLETED; exit: 0; error: -; workDir: /Users/sly/Downloads/perturbseq_pipeline/work/0c/3ea9117e99b70e3db15fa77cd94f1f]
+May-06 20:52:00.454 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+May-06 20:52:00.454 [Task submitter] INFO  nextflow.Session - [44/c434b4] Submitted process > CALCULATE_KNOCKDOWN (Calculating for sample2)
+May-06 20:52:00.458 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+May-06 20:52:00.458 [Task submitter] INFO  nextflow.Session - [7c/34adb3] Submitted process > CALCULATE_KNOCKDOWN (Calculating for sample1)
+May-06 20:52:00.497 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: CALCULATE_KNOCKDOWN (Calculating for sample2); status: COMPLETED; exit: 0; error: -; workDir: /Users/sly/Downloads/perturbseq_pipeline/work/44/c434b4ab845edfa81bb71faee843f4]
+May-06 20:52:00.498 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: CALCULATE_KNOCKDOWN (Calculating for sample1); status: COMPLETED; exit: 0; error: -; workDir: /Users/sly/Downloads/perturbseq_pipeline/work/7c/34adb3cbb730f0c1b821c25bd7c0bf]
+May-06 20:52:00.506 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+May-06 20:52:00.506 [Task submitter] INFO  nextflow.Session - [93/cb2d70] Submitted process > GENERATE_REPORT
+May-06 20:52:00.539 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: GENERATE_REPORT; status: COMPLETED; exit: 0; error: -; workDir: /Users/sly/Downloads/perturbseq_pipeline/work/93/cb2d7033b6069a678d77e66cd64e29]
+May-06 20:52:00.540 [main] DEBUG nextflow.Session - Session await > all processes finished
+May-06 20:52:00.645 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+May-06 20:52:00.645 [main] DEBUG nextflow.Session - Session await > all barriers passed
+May-06 20:52:00.647 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+May-06 20:52:00.650 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=5; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=3ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=2; peakCpus=2; peakMemory=0; ]
+May-06 20:52:00.784 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+May-06 20:52:00.790 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+May-06 20:52:00.790 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

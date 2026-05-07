@@ -1,0 +1,19 @@
+// AWS Batch Configuration
+aws {
+    region = 'us-east-1'
+    batch {
+        cliPath = '/home/ec2-user/miniconda/bin/aws'
+    }
+}
+
+process {
+    executor = 'awsbatch'
+    queue = 'perturbseq-queue'
+    container = 'your-docker-image:latest'
+}
+
+params {
+    reads = 's3://your-bucket/data/*.fastq.gz'
+    genome = 's3://your-bucket/reference/genome.fa'
+    outdir = 's3://your-bucket/results'
+}

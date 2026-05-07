@@ -1,0 +1,72 @@
+May-06 20:39:57.086 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -with-docker
+May-06 20:39:57.124 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.0
+May-06 20:39:57.160 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/Users/sly/.nextflow/plugins; core-plugins: nf-amazon@3.9.0,nf-azure@1.22.2,nf-cloudcache@0.6.0,nf-codecommit@0.5.1,nf-console@1.3.0,nf-google@1.27.2,nf-k8s@1.5.2,nf-seqera@0.19.0,nf-tower@1.27.0,nf-wave@1.20.0
+May-06 20:39:57.182 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+May-06 20:39:57.183 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+May-06 20:39:57.184 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+May-06 20:39:57.197 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+May-06 20:39:57.300 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+May-06 20:39:57.303 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+May-06 20:39:57.316 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+May-06 20:39:57.338 [main] DEBUG nextflow.config.ConfigBuilder - Enabling execution in Docker container as requested by command-line option `-with-docker -`
+May-06 20:39:57.346 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+May-06 20:39:57.347 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+May-06 20:39:57.361 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /Users/sly/.nextflow/secrets/store.json
+May-06 20:39:57.363 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@537c8c7e] - activable => nextflow.secret.LocalSecretsProvider@537c8c7e
+May-06 20:39:57.385 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [reverent_mirzakhani] - revision: f744f30a89
+May-06 20:39:57.444 [main] DEBUG nextflow.Session - Session UUID: f5262717-b71c-49d4-b777-06a2e4c35bdb
+May-06 20:39:57.444 [main] DEBUG nextflow.Session - Run name: reverent_mirzakhani
+May-06 20:39:57.444 [main] DEBUG nextflow.Session - Executor pool size: 8
+May-06 20:39:57.451 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+May-06 20:39:57.454 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+May-06 20:39:57.491 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.0 build 12031
+  Created: 29-04-2026 04:00 UTC (00:00 EDT)
+  System: Mac OS X 26.4.1
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+  Encoding: UTF-8 (UTF-8)
+  Process: 23046@Mac.lan [192.168.1.21]
+  CPUs: 8 - Mem: 8 GB (119.2 MB) - Swap: 6 GB (933.8 MB)
+May-06 20:39:57.499 [main] DEBUG nextflow.Session - Work-dir: /Users/sly/Downloads/perturbseq_pipeline/work [Mac OS X]
+May-06 20:39:57.500 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /Users/sly/Downloads/perturbseq_pipeline/bin
+May-06 20:39:57.506 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+May-06 20:39:57.510 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+May-06 20:39:57.511 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+May-06 20:39:57.526 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+May-06 20:39:57.533 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+May-06 20:39:57.580 [main] DEBUG nextflow.Session - Session start
+May-06 20:39:57.584 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+May-06 20:39:57.758 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+May-06 20:39:57.765 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+May-06 20:39:57.791 [main] ERROR nextflow.cli.Launcher - Script compilation failed
+nextflow.exception.ScriptCompilationException: Script compilation failed
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse0(ScriptLoaderV2.groovy:129)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse(ScriptLoaderV2.groovy:81)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse(ScriptLoaderV2.groovy)
+	at nextflow.script.ScriptRunner.parseScript(ScriptRunner.groovy:215)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:126)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:441)
+	at nextflow.cli.Launcher.run(Launcher.groovy:526)
+	at nextflow.cli.Launcher.main(Launcher.groovy:686)
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+Main: 140: Statements cannot be mixed with script declarations -- move statements into a process, workflow, or function @ line 140, column 1.
+   workflow.onComplete {
+   ^
+
+1 error
+
+	at org.codehaus.groovy.control.ErrorCollector.failIfErrors(ErrorCollector.java:292)
+	at org.codehaus.groovy.control.ErrorCollector.addFatalError(ErrorCollector.java:148)
+	at nextflow.script.parser.ScriptAstBuilder.collectSyntaxError(ScriptAstBuilder.java:2187)
+	at nextflow.script.parser.ScriptAstBuilder.compilationUnit(ScriptAstBuilder.java:239)
+	at nextflow.script.parser.ScriptAstBuilder.buildAST(ScriptAstBuilder.java:202)
+	at nextflow.script.parser.ScriptParserPlugin.buildAST(ScriptParserPlugin.java:51)
+	at org.codehaus.groovy.control.SourceUnit.buildAST(SourceUnit.java:256)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at org.codehaus.groovy.control.CompilationUnit.compile(CompilationUnit.java:631)
+	at nextflow.script.parser.v2.ScriptCompiler.compile0(ScriptCompiler.java:146)
+	at nextflow.script.parser.v2.ScriptCompiler.compile(ScriptCompiler.java:112)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse0(ScriptLoaderV2.groovy:114)
+	... 7 common frames omitted
